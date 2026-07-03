@@ -150,3 +150,4 @@ cd house_price_prediction
 ## Acknowledgments
 
 This project was developed as a final year project for a school friend of mine.
+# house_predictor
